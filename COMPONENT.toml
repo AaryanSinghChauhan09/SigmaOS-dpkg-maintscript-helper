@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-dpkg-maintscript-helper"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts"
+upstream = []
+
+[contract]
+provides = ["dpkg-maintscript-helper", "sigmaos-dpkg-maintscript-helper"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test; 124/124 differential scenarios vs real dpkg-maintscript-helper"
+next_milestone = "conffile edge coverage (obsolete markers, multi-arch)"

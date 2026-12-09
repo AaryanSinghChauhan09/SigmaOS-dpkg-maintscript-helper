@@ -1,0 +1,24 @@
+# AGENTS.md — SigmaOS-dpkg-maintscript-helper
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs the reference
+  `dpkg-maintscript-helper` POSIX shell script (dpkg-error.sh diagnostics,
+  external command pipelines, `set -e` semantics, `.dpkg-*` state files,
+  including quirks such as two-argument debug calls joined by `$*`
+  producing double spaces).

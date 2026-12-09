@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-dpkg-maintscript-helper"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts"
+
+[lib]
+name = "sigmaos_dpkg_maintscript_helper"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dpkg-maintscript-helper"
+path = "src/main.rs"
