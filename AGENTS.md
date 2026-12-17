@@ -22,3 +22,7 @@ cargo fmt --check
   external command pipelines, `set -e` semantics, `.dpkg-*` state files,
   including quirks such as two-argument debug calls joined by `$*`
   producing double spaces).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-dpkg-maintscript-helper-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
