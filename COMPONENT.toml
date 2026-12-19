@@ -12,5 +12,5 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "cargo test; 124/124 differential scenarios vs real dpkg-maintscript-helper"
+test_evidence = "cargo test; 124/124 differential scenarios vs real dpkg-maintscript-helper; tests/build-deb.sh PASS"
 next_milestone = "conffile edge coverage (obsolete markers, multi-arch)"
