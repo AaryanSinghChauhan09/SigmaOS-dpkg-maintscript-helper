@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dpkg-maintscript-helper-maintenance
-description: Maintain SigmaOS-dpkg-maintscript-helper (system): dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts
+description: "Maintain SigmaOS-dpkg-maintscript-helper (system): dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts"
 ---
 
 # SigmaOS-dpkg-maintscript-helper Maintenance & Parity Skill
