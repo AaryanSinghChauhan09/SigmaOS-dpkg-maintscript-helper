@@ -28,7 +28,7 @@ Includes upstream quirks: two-argument `debug`/`error` calls joined by
 `$*` (double space after `package `), `dirname`-relative symlink targets,
 and `dirname`-relative `ABS_SYMLINK_TARGET` resolution.
 
-Differential-verified: 103/103 scenario sequences byte-identical vs the
+Differential-verified: 124/124 + re-verified 103/103 scenario sequences byte-identical vs dpkg-maintscript-helper 1.22.6 (stdout/stderr/rc/fs-tree; DPKG_COLORS/DEBUG/DATADIR/ROOT edges covered).
 reference tool (stdout, stderr, exit codes, filesystem state, stub call
 logs).
 

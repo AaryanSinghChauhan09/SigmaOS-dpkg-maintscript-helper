@@ -57,7 +57,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 - **Declared maturity:** `Implemented`
 - **Next milestone:** wire into ISO image / dependent suites; keep differential harness current
-- **Test evidence:** cargo test (11); 103/103 differential scenarios vs real dpkg-maintscript-helper 1.22.6 (byte-identical stdout/stderr/rc/fs-tree); tests/build-deb.sh PASS
+- **Test evidence:** cargo test (11); 124/124 + re-verified 103/103 scenario sequences byte-identical vs dpkg-maintscript-helper 1.22.6 (stdout/stderr/rc/fs-tree; DPKG_COLORS/DEBUG/DATADIR/ROOT edges covered); tests/build-deb.sh PASS
 - Declared next milestone: wire into ISO image / dependent suites; keep differential harness current
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).

@@ -27,7 +27,7 @@ Use this skill whenever modifying `SigmaOS-dpkg-maintscript-helper` code, tests,
 
 - **Working State:** Implemented — differential-verified vs dpkg-maintscript-helper 1.22.6
 - **Maturity:** Stable
-- **Test Evidence:** 11 cargo tests; 103/103 differential scenarios vs real dpkg-maintscript-helper 1.22.6 byte-identical
+- **Test Evidence:** 11 cargo tests; 124/124 + re-verified 103/103 scenario sequences byte-identical vs dpkg-maintscript-helper 1.22.6 (stdout/stderr/rc/fs-tree; DPKG_COLORS/DEBUG/DATADIR/ROOT edges covered)
 - **Next Milestone:** Wire into ISO image / dependent suites; keep differential harness current
 - **CI Workflows:** .github/workflows/ci.yml
 - **Git State:** `main` clean, pushed

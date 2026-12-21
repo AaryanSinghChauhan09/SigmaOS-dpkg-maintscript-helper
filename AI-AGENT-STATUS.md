@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~1695 LOC + 3 shell script(s), ~139 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(changelog): backfill Unreleased entries from git history (2026-12-21)
-- **Working tree:** 5 uncommitted change(s)
+- **Last commit:** docs(wiki): sync test evidence count (2026-12-21)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 
@@ -27,7 +27,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Declared maturity:** `Implemented`
 - **Next milestone:** wire into ISO image / dependent suites; keep differential harness current
-- **Test evidence:** cargo test (11); differential vs dpkg-maintscript-helper 1.22.6: 103/103 byte-identical scenarios (stdout/stderr/rc/fs-tree incl. DPKG_COLORS/DPKG_DEBUG/DPKG_DATADIR/DPKG_ROOT edges); tests/build-deb.sh PASS
+- **Test evidence:** cargo test (11); 124/124 + re-verified 103/103 scenario sequences byte-identical vs dpkg-maintscript-helper 1.22.6 (stdout/stderr/rc/fs-tree; DPKG_COLORS/DEBUG/DATADIR/ROOT edges covered); tests/build-deb.sh PASS
 - Declared next milestone: wire into ISO image / dependent suites; keep differential harness current
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
