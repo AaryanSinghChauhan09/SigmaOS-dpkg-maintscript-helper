@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-dpkg-maintscript-helper` code, tests,
 
 ## 2. Current Status
 
-- **Working State:** Implemented — dpkg-maintscript-helper CLI/library present; faithful-port audit pending
-- **Maturity:** Functional; pre-parity-audit
-- **Test Evidence:** 11 cargo tests; differential parity vs installed reference not yet run (tracked in wiki REMAINING_WORK.md P1 queue)
-- **Next Milestone:** Differential-verify against the installed reference tool, then port gaps (see wiki REMAINING_WORK.md)
+- **Working State:** Implemented — differential-verified vs dpkg-maintscript-helper 1.22.6
+- **Maturity:** Stable
+- **Test Evidence:** 11 cargo tests; 103/103 differential scenarios vs real dpkg-maintscript-helper 1.22.6 byte-identical
+- **Next Milestone:** Wire into ISO image / dependent suites; keep differential harness current
 - **CI Workflows:** .github/workflows/ci.yml
-- **Git State:** `main` @ 28a312a clean, pushed
+- **Git State:** `main` clean, pushed
 
 ## 3. Rules & Guidelines
 

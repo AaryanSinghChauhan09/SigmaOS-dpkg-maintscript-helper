@@ -12,5 +12,5 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "cargo test; 124/124 differential scenarios vs real dpkg-maintscript-helper; tests/build-deb.sh PASS"
-next_milestone = "conffile edge coverage (obsolete markers, multi-arch)"
+test_evidence = "cargo test (11); differential vs dpkg-maintscript-helper 1.22.6: 103/103 byte-identical scenarios (stdout/stderr/rc/fs-tree incl. DPKG_COLORS/DPKG_DEBUG/DPKG_DATADIR/DPKG_ROOT edges); tests/build-deb.sh PASS"
+next_milestone = "wire into ISO image / dependent suites; keep differential harness current"

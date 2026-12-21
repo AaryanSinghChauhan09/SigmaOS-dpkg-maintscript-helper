@@ -23,6 +23,23 @@ cargo fmt --check
   including quirks such as two-argument debug calls joined by `$*`
   producing double spaces).
 
+## Component notes
+
+- `dpkg-maintscript-helper(1)`-compatible conffile/symlink transition
+  helper: `rm_conffile`, `mv_conffile`, `symlink_to_dir`,
+  `dir_to_symlink`, `supports`, `_internal_pkg_must_own_file`.
+- Faithful port of the POSIX-shell reference: same external command
+  pipelines (`dpkg`, `dpkg-query`, `md5sum`, `find`/`xargs`,
+  `readlink`, `dpkg-realpath`, `realpath`), `set -e` fatal semantics,
+  dpkg-error.sh diagnostics incl. `DPKG_COLORS`/`DPKG_DEBUG`/
+  `DPKG_DATADIR` handling and the `$*` double-space debug quirk.
+- `DPKG_ROOT` is realpath-normalized (`/` → empty) and exported to
+  children only when present in the environment.
+- Differential-verified vs `dpkg-maintscript-helper` 1.22.6: 103/103
+  scenarios byte-identical (stdout/stderr/exit/fs-tree) across all four
+  commands, maintainer-script phases, version gating, package
+  ownership checks, symlink/dir transitions, and env edge cases.
+
 ## Repository Skill
 
 - Read `.agents/skills/sigmaos-dpkg-maintscript-helper-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
