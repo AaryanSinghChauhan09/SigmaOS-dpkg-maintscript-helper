@@ -28,7 +28,7 @@ Includes upstream quirks: two-argument `debug`/`error` calls joined by
 `$*` (double space after `package `), `dirname`-relative symlink targets,
 and `dirname`-relative `ABS_SYMLINK_TARGET` resolution.
 
-Differential-verified: 124/124 scenario sequences byte-identical vs the
+Differential-verified: 103/103 scenario sequences byte-identical vs the
 reference tool (stdout, stderr, exit codes, filesystem state, stub call
 logs).
 

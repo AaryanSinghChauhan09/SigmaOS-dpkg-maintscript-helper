@@ -12,7 +12,7 @@ SigmaOS-dpkg-maintscript-helper is a SigmaOS component. **Language:** rust · **
 
 **License:** GPL-3.0-or-later · **Maturity:** Implemented
 
-**Test evidence:** cargo test; 124/124 differential scenarios vs real dpkg-maintscript-helper; tests/build-deb.sh PASS
+**Test evidence:** cargo test (11); 103/103 differential scenarios vs real dpkg-maintscript-helper 1.22.6 byte-identical; tests/build-deb.sh PASS
 
 ## Engineering principles
 
