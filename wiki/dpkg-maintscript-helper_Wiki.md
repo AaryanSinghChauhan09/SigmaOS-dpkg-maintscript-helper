@@ -6,7 +6,7 @@ dpkg-maintscript-helper-compatible conffile/symlink transition helper for mainta
 
 SigmaOS-dpkg-maintscript-helper is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `dpkg-maintscript-helper` `sigmaos-dpkg-maintscript-helper`
+**Provides:** `dpkg-maintscript-helper`, `sigmaos-dpkg-maintscript-helper`
 
 **Depends on:** (none)
 
