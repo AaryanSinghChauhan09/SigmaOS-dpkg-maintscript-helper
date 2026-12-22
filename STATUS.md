@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  dpkg-maintscript-helper  sigmaos-dpkg-maintscript-helper
+- Provides:  `dpkg-maintscript-helper`, `sigmaos-dpkg-maintscript-helper`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
