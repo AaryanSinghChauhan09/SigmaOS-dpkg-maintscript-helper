@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
