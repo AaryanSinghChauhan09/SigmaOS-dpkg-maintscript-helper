@@ -17,7 +17,7 @@ Environment: `DPKG_ROOT` (path prefix, realpath-normalized),
 
 ## Fidelity notes
 
-Faithful port of the reference POSIX-shell implementation: identical
+SigmaOS-native POSIX-shell implementation: identical
 external pipelines (`dpkg --compare-versions`/`--validate-version`,
 `dpkg-query -W -f='${Conffiles}'`/`-L` + `sed`/`grep`, `md5sum`,
 `find | xargs` recursion into `_internal_pkg_must_own_file`,
