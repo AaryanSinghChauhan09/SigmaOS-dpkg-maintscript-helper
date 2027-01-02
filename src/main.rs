@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! dpkg-maintscript-helper CLI — drop-in compatible with the reference tool.
 
 use sigmaos_dpkg_maintscript_helper as dmh;
