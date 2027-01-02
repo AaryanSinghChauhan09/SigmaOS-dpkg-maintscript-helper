@@ -1,6 +1,7 @@
 ## SigmaOS-dpkg-maintscript-helper
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dpkg-maintscript-helper — Development Plan
 - [dpkg-maintscript-helper_Wiki](dpkg-maintscript-helper_Wiki.md) — SigmaOS-dpkg-maintscript-helper Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-dpkg-maintscript-helper — Regression Matrix
 - [SIGMAOS-DPKG-MAINTSCRIPT-HELPER_Wiki](SIGMAOS-DPKG-MAINTSCRIPT-HELPER_Wiki.md) — SigmaOS-SigmaOS-dpkg-maintscript-helper Component Wiki
